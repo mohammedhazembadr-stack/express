@@ -1,0 +1,11 @@
+{
+  "nextId": 3,
+  "users": {
+    "1": {
+      "id": 1,
+      "name": "ali",
+      "age": 27,
+      "email": "user@email.com"
+    }
+  }
+}
